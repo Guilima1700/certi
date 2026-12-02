@@ -88,8 +88,8 @@ em{font-style:normal}
 .hero-copy{max-width:735px}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold-soft);font-size:.98rem;font-weight:500;letter-spacing:.01em;line-height:1.45}
 .eyebrow span{width:31px;height:1px;background:currentColor;flex:none}
-h1{font-family:var(--destaque);font-weight:400;font-size:clamp(4.2rem,6.9vw,7.2rem);line-height:.99;letter-spacing:-.033em;margin:22px 0 21px}
-h1 em{color:#f0d298;font-weight:inherit}
+h1{font-family:var(--fonte);font-weight:700;font-size:clamp(2.8rem,4.8vw,4.35rem);line-height:1.06;letter-spacing:-.035em;margin:22px 0 21px;text-wrap:balance}
+h1 em{color:#f0d298;font-style:normal;font-weight:inherit}
 .hero-copy>p:not(.eyebrow){color:#f0f1f0;max-width:505px;font-size:1.045rem;line-height:1.65;text-wrap:pretty}
 .actions{display:flex;align-items:center;gap:28px;margin-top:31px}
 .text-link{font-size:.92rem;font-weight:500;padding:8px 0 4px;border-bottom:1px solid #e7d4b2a6;transition:color .18s}
@@ -268,7 +268,7 @@ form>.button{margin-top:22px;width:100%}
   .hero{display:block;padding:calc(var(--nav-h) + 40px) 0 28px;min-height:0}
   .cover:after{background:linear-gradient(90deg,#051724e8,#061b2b91 78%,#061b2b66),linear-gradient(0deg,#05172495,transparent 38%)}
   .hero-photo img{object-position:59% center}
-  h1{font-size:clamp(3.2rem,10.1vw,4.7rem);margin:19px 0 17px}
+  h1{font-size:clamp(1.85rem,8.2vw,3.3rem);margin:19px 0 17px}
   .hero-copy>p:not(.eyebrow){font-size:1rem;max-width:440px}
   .eyebrow{font-size:.9rem;gap:9px}
   .actions{gap:18px;margin-top:24px;flex-wrap:wrap}
