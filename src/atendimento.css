@@ -1,0 +1,14 @@
+.atendimento{padding-block:clamp(48px,7vw,100px);background:#eaf0ee;scroll-margin-top:80px}
+.atendimento-grade{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:clamp(30px,5vw,80px);align-items:start}
+.atendimento-intro .eyebrow{color:#77582c}
+.atendimento-intro h2{margin:14px 0 18px}
+.atendimento-intro>p:last-child,.contato-aviso{color:var(--muted)}
+.atendimento form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:clamp(18px,3vw,38px);background:#fffefa;border:1px solid #d3d9d4;border-radius:14px}
+.atendimento label{display:block;font-size:.96rem;font-weight:600}
+.atendimento small{font-size:.78rem;font-weight:400;color:var(--muted)}
+.atendimento :is(input,select,textarea){display:block;width:100%;min-width:0;margin-top:6px;padding:11px;border:1px solid #aebbbc;border-radius:6px;background:white;color:var(--ink);font:inherit;font-size:1rem;font-weight:400}
+.atendimento textarea{resize:vertical}
+.campo-amplo{grid-column:1/-1}
+.contato-aviso{margin-top:8px;font-size:.88rem}
+@media(max-width:860px){.atendimento-grade{grid-template-columns:1fr}}
+@media(max-width:560px){.atendimento form{grid-template-columns:minmax(0,1fr)}}

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Icon from "./Icon.jsx";
 import { catalogo } from "./servicos.js";
+import { numero, direto } from "./contato.js";
 
 export default function Pedido({ inicial, fechar }) {
   const dialogo = useRef(null),
@@ -30,8 +31,6 @@ export default function Pedido({ inicial, fechar }) {
     "." +
     (cidade.trim() ? "\nCidade e estado: " + cidade.trim() + "." : "") +
     "\nQuais dados são necessários e qual é o prazo?";
-  const numero = import.meta.env.VITE_WHATSAPP_COMERCIAL || "";
-  const direto = /^55\d{10,11}$/.test(numero);
   async function copiar() {
     try {
       await navigator.clipboard.writeText(mensagem);

@@ -31,6 +31,7 @@ export default function Rodape({ pedir }) {
           <a href="#servicos">Serviços</a>
           <a href="#como-funciona">Como funciona</a>
           <a href="#duvidas">Dúvidas frequentes</a>
+          <a href="#atendimento">Atendimento pelo WhatsApp</a>
         </nav>
       </div>
       <div className="wrap rodape-base">

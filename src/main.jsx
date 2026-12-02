@@ -7,6 +7,7 @@ import Abertura from "./Abertura.jsx";
 import Catalogo from "./Catalogo.jsx";
 import ComoFunciona from "./ComoFunciona.jsx";
 import Duvidas from "./Duvidas.jsx";
+import Atendimento from "./Atendimento.jsx";
 import Rodape from "./Rodape.jsx";
 import Pedido from "./Pedido.jsx";
 import { iniciar } from "./revelar.js";
@@ -33,6 +34,7 @@ function App() {
         <Catalogo pedir={pedir} />
         <ComoFunciona pedir={pedir} />
         <Duvidas pedir={pedir} />
+        <Atendimento />
       </main>
       <Rodape pedir={pedir} />
       {pedido !== null && (
