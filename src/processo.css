@@ -1,0 +1,125 @@
+.roteiro {
+  background: var(--stone);
+}
+.roteiro-layout {
+  display: grid;
+  grid-template-columns: 0.92fr 1fr;
+  gap: clamp(32px, 6vw, 90px);
+  align-items: stretch;
+}
+.roteiro-foto {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #10293b;
+  color: white;
+  padding: clamp(25px, 3.6vw, 56px);
+  min-height: 420px;
+}
+.roteiro-foto img,
+.roteiro-foto:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.roteiro-foto:after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(0deg, #061827ed, #071c2e90 50%, transparent 95%);
+}
+.roteiro-foto h2 {
+  font-size: clamp(2.2rem, 3.6vw, 3.7rem);
+}
+.roteiro-foto em {
+  color: var(--gold-soft);
+  font-weight: inherit;
+}
+.roteiro-conteudo {
+  align-self: center;
+}
+.roteiro ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.roteiro li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 22px;
+  padding-bottom: 30px;
+}
+.roteiro li:not(:last-child):before {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 48px;
+  bottom: 4px;
+  width: 1px;
+  background: linear-gradient(#b9a77a, #d3cbb3);
+}
+.marco {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #b59a5c;
+  background: #f8f5ea;
+  color: var(--bronze);
+  font: 600 1.2rem/1 var(--fonte);
+  padding-top: 3px;
+}
+.roteiro h3 {
+  font-family: var(--fonte);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+.roteiro li p {
+  color: var(--muted);
+  max-width: 52ch;
+}
+.roteiro .ink {
+  margin: 4px 0 0 66px;
+}
+@media (max-width: 920px) {
+  .roteiro-layout {
+    grid-template-columns: 1fr;
+  }
+  .roteiro-foto {
+    min-height: 320px;
+  }
+}
+@media (max-width: 700px) {
+  .roteiro-layout {
+    gap: 28px;
+  }
+  .roteiro-foto {
+    min-height: 235px;
+  }
+  .roteiro h3 {
+    font-size: 1.35rem;
+  }
+  .roteiro li {
+    gap: 16px;
+    grid-template-columns: 40px 1fr;
+  }
+  .roteiro li:not(:last-child):before {
+    left: 19px;
+    top: 44px;
+  }
+  .marco {
+    height: 40px;
+    font-size: 1.1rem;
+  }
+  .roteiro .ink {
+    margin-left: 56px;
+  }
+}

@@ -1,91 +1,28 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#091c2b">
-  <meta name="description" content="Encontre certidões imobiliárias, judiciais, fiscais e cartorárias. A CERTI orienta sua solicitação pelo número da matrícula ou endereço do imóvel em todo o Brasil.">
-  <title>CERTI | Certidões imobiliárias e apoio documental</title>
-  <link rel="icon" href="assets/icone.png">
-  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="estilo.css">
-  <link rel="stylesheet" href="abertura.css">
-  <script defer src="catalogo.js"></script>
-  <script defer src="contato.js"></script>
-  <script defer src="site.js"></script>
-  <script defer src="abertura.js"></script>
-</head>
-<body>
-<a class="skip" href="#servicos">Ir para os serviços</a>
-<div class="journey" id="inicio">
-<div class="cover">
-  <div class="scene" aria-hidden="true">
-    <picture class="hero-photo"><source media="(max-width: 700px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" alt=""></picture>
-    <picture class="room"><source media="(prefers-reduced-motion: no-preference) and (max-width: 700px)" srcset="assets/interior-mobile.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="assets/interior.webp"><img alt="" fetchpriority="high" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="></picture>
-  </div>
-  <header class="wrap main-header">
-    <a class="brand" href="#inicio" aria-label="CERTI, início"><img src="assets/marca.png" alt="" width="50" height="43"><span><b>CERTI</b><small>Certidões imobiliárias</small></span></a>
-    <nav id="navigation" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
-    <button class="button line-light header-cta" data-request="Orientação especializada" aria-label="Fale com a CERTI"><i data-icon="chat"></i><span class="wide-label">Fale com a CERTI</span><span class="small-label">Contato</span></button>
-    <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menu"><i data-icon="menu"></i></button>
-  </header>
-  <div class="intro-guide wrap" hidden>
-    <div class="scroll-guide"><span class="scroll-track" aria-hidden="true"></span><p>Role para sair <em>da casa.</em></p></div>
-    <button type="button" class="skip-intro">Pular abertura</button>
-  </div>
-  <main class="wrap hero" aria-labelledby="titulo">
-    <div class="hero-copy">
-      <div class="eyebrow light"><span></span>Assessoria documental imobiliária</div>
-      <h1 id="titulo" tabindex="-1">Seu imóvel merece<br><em>atenção aos detalhes.</em></h1>
-      <p>Solicite certidões e conheça a situação do seu imóvel antes de comprar, vender ou regularizar. A CERTI orienta você em cada etapa.</p>
-      <div class="actions"><button class="button gold" data-request><i data-icon="file-check"></i>Solicitar certidão</button><a class="text-link" href="#servicos">Explorar serviços</a></div>
-    </div>
-    <a class="deadline" href="#prazos" aria-label="Prazo de até 4 horas úteis por matrícula. Consulte as condições."><i data-icon="clock"></i><span><small>Por número de matrícula</small><strong>Até 4 horas úteis*</strong></span></a>
-  </main>
-</div>
-</div>
-<section class="trust" aria-label="Atendimento da CERTI"><div class="wrap trust-inner">
-  <div><i data-icon="map-pin"></i><span>Atendimento em todo o Brasil</span></div>
-  <div><i data-icon="monitor"></i><span>Solicitação 100% online</span></div>
-  <div><i data-icon="headset"></i><span>Suporte especializado</span></div>
-</div></section>
-<section class="catalog wrap section" id="servicos" aria-labelledby="catalog-title">
-  <div class="eyebrow"><span></span>Nossos serviços</div>
-  <div class="section-head"><h2 id="catalog-title">De qual certidão você precisa?</h2><label class="search"><i data-icon="search"></i><input id="busca" type="search" aria-label="Buscar serviço em todo o catálogo" placeholder="Buscar um serviço"></label></div>
-  <div class="filters" role="group" aria-label="Categorias de serviços" id="filtros"></div>
-  <div id="resultado" class="sr-only" role="status"></div>
-  <div id="cards" class="cards"></div>
-  <div id="more-row"><button class="more" id="more" type="button"></button></div>
-  <noscript>Ative o JavaScript para pesquisar o catálogo e preparar sua solicitação.</noscript>
-</section>
-<section class="process section" id="como-funciona"><div class="wrap process-grid">
-  <div class="architecture"><img src="assets/arquitetura.webp" width="1000" height="850" loading="lazy" alt="Fachada de uma residência com jardim ao anoitecer"></div>
-  <div><div class="eyebrow"><span></span>Como funciona</div>
-  <h2>Do pedido ao documento.</h2>
-  <ol class="steps">
-    <li><h3>Escolha o serviço</h3><p>Encontre a certidão no catálogo ou peça ajuda à equipe para identificar o documento adequado à sua negociação.</p></li>
-    <li><h3>Confirme os dados e o orçamento</h3><p>Para certidões de imóvel, tenha em mãos a matrícula ou o endereço. A equipe confirma o valor, o prazo e as condições antes do pagamento.</p></li>
-    <li><h3>Acompanhe com a CERTI</h3><p>Após a validação dos dados e do pagamento, a equipe acompanha o pedido junto ao órgão emissor e orienta a entrega.</p></li>
-  </ol></div>
-</div></section>
-<section id="duvidas" class="wrap section faq-grid"><div><div class="eyebrow"><span></span>Dúvidas frequentes</div><h2>Antes de solicitar.</h2><p>A equipe também orienta quem está reunindo a documentação pela primeira vez.</p><button class="button ink" data-request="Orientação especializada"><i data-icon="chat"></i>Pedir orientação</button></div>
-<div class="faqs">
-  <details id="prazos"><summary>Qual é o prazo para receber a certidão?</summary><p>Para pedidos de imóvel pelo número da matrícula, a estimativa é de até 4 horas úteis. Pelo endereço, é de até 5 dias úteis. Os prazos contam após o pagamento e a validação dos dados, conforme a disponibilidade do órgão emissor. Outros serviços têm prazo confirmado no orçamento.</p></details>
-  <details><summary>Posso pedir sem saber a matrícula?</summary><p>Sim. Selecione “Pesquisa de matrícula” e informe à equipe o endereço completo, a cidade e o estado do imóvel. A disponibilidade da busca depende do cartório responsável.</p></details>
-  <details><summary>Qual a diferença entre matrícula e escritura?</summary><p>A escritura formaliza o negócio entre as partes. A matrícula é o registro individual do imóvel, com sua descrição e os atos registrados e averbados ao longo do tempo.</p></details>
-  <details><summary>Como saber quanto vou pagar?</summary><p>A equipe verifica o tipo de certidão, a localização e o órgão emissor para apresentar o orçamento. Você confere o valor e as instruções de pagamento via Pix antes de confirmar.</p></details>
-  <details><summary>A CERTI atende corretores e imobiliárias?</summary><p>Sim. O apoio inclui organização documental, montagem de dossiê imobiliário, orientação para regularização e acompanhamento de processos.</p></details>
-</div></section>
-<footer><div class="wrap foot"><a class="brand" href="#inicio" aria-label="CERTI, voltar ao início"><img src="assets/marca.png" alt="" width="50" height="43"><span><b>CERTI</b><small>Certidões imobiliárias</small></span></a><p>Certidões, regularização e apoio documental.</p><a href="#inicio">Voltar ao início</a></div></footer>
-<dialog id="pedido" aria-labelledby="pedido-title">
-  <div class="modal-head"><span class="modal-mark"><i data-icon="file-check"></i></span><button class="close" aria-label="Fechar solicitação"><i data-icon="x"></i></button></div>
-  <h2 id="pedido-title">Solicitar certidão</h2>
-  <p id="intro-pedido">Escolha o serviço para preparar seu pedido de orçamento.</p>
-  <form id="form-pedido"><label for="servico">Serviço desejado</label><select required id="servico"></select>
-    <div class="service-note" id="nota"></div>
-    <label for="local">Cidade e estado <small>(opcional)</small></label><input id="local" maxlength="110" placeholder="Ex. Campinas, SP" autocomplete="off">
-    <button class="button gold" type="submit" id="submit-request">Preparar solicitação</button>
-  </form>
-  <div id="resumo" hidden><label for="mensagem">Mensagem para a equipe CERTI</label><textarea id="mensagem" readonly rows="5"></textarea><p id="handoff-info"></p><div class="modal-actions"><button class="button gold" id="copiar">Copiar mensagem</button><button class="more" id="editar">Editar pedido</button></div><span role="status" id="copy-status"></span></div>
-</dialog>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#091c2b" />
+    <meta
+      name="description"
+      content="Encontre certidões imobiliárias, judiciais, fiscais e cartorárias. A CERTI orienta sua solicitação pelo número da matrícula ou endereço do imóvel em todo o Brasil."
+    />
+    <title>CERTI | Certidões imobiliárias e apoio documental</title>
+    <link rel="icon" href="assets/certi-icone.png" />
+    <link
+      rel="preload"
+      href="assets/instrument-serif.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/estilo.css" />
+    <link rel="stylesheet" href="/abertura.css" />
+    <script type="module" crossorigin src="/assets/index-C-isqiru.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bbot6DNM.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

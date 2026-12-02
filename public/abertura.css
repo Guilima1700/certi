@@ -1,0 +1,32 @@
+/* As duas fotografias compartilham a posição da porta de correr da fachada. */
+.scene{position:absolute;inset:0;z-index:-2;overflow:hidden;background:var(--navy);pointer-events:none}
+.scene .hero-photo,.scene .hero-photo img{z-index:auto;display:block}
+.room{display:none}
+.com-percurso::after{content:"";display:block;height:clamp(460px,112svh,1180px)}
+.com-percurso .cover{position:sticky;top:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;isolation:isolate;--entrada:0;--subida:23px}
+.com-percurso .hero{flex:1;opacity:var(--entrada);transform:translateY(var(--subida))}
+.com-percurso .hero[inert]{pointer-events:none}
+.com-percurso .scene .hero-photo img{object-position:50% 55%}
+.com-percurso .room{display:block;position:absolute;left:0;top:0;transform-origin:0 0;clip-path:polygon(1% 10%,99% 0,99% 100%,1% 84%);pointer-events:none}
+.room img{width:100%;height:100%;object-fit:cover;display:block}
+.com-percurso .cover:after{opacity:var(--entrada)}
+.com-percurso .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,13,23,.80),rgba(3,13,23,.15) 22%,transparent 40%,transparent 62%,rgba(3,13,23,.82));opacity:calc(1 - var(--entrada))}
+.intro-guide{position:absolute;left:0;right:0;bottom:clamp(32px,7svh,85px);display:flex;align-items:center;justify-content:space-between;gap:24px;z-index:1}
+.scroll-guide{display:flex;align-items:center;gap:21px}
+.scroll-guide p{font:400 clamp(2.35rem,4.8vw,5.3rem)/1.04 var(--serif);letter-spacing:-.025em;text-shadow:0 1px 18px #1018204d}
+.scroll-guide em{color:#f3d7a2}
+.scroll-track{position:relative;height:clamp(40px,4.6vw,60px);width:2px;border-radius:2px;background:#ffffff5e;overflow:hidden}
+.scroll-track:after{content:"";position:absolute;top:0;width:100%;height:34%;background:var(--gold);animation:percurso-guia 2.6s ease-in-out infinite}
+@keyframes percurso-guia{0%,100%{transform:translateY(-100%);opacity:0}24%{opacity:1}76%{opacity:1}93%{transform:translateY(300%);opacity:0}}
+.skip-intro{color:white;border:1px solid #d2c6ad99;border-radius:99px;background:#101e2ac2;padding:11px 19px;font-size:.9rem}
+.skip-intro:hover{background:#1c3544;border-color:var(--gold)}
+#titulo:focus:not(:focus-visible){outline:0}
+@media(max-width:700px){
+  .com-percurso .scene .hero-photo img{object-position:59% 55%}
+  .com-percurso .hero{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  .intro-guide{flex-wrap:wrap;align-items:flex-start;gap:19px;bottom:7svh}
+  .scroll-guide{gap:13px}
+  .skip-intro{font-size:.86rem;padding:9px 15px}
+}
+@media(prefers-reduced-motion:reduce){.room,.intro-guide{display:none!important}}
+
