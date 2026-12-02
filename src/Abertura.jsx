@@ -19,7 +19,14 @@ export default function Abertura({ pedir }) {
             <picture className="room">
               <source
                 media="(prefers-reduced-motion: no-preference) and (max-width: 700px)"
-                srcSet="assets/interior-mobile.webp"
+                type="image/avif"
+                sizes="max(131vw, 186vh)"
+                srcSet="assets/sala-1680.avif 1680w, assets/sala-3000.avif 3000w, assets/sala-4800.avif 4800w"
+              />
+              <source
+                media="(prefers-reduced-motion: no-preference) and (max-width: 700px)"
+                sizes="max(131vw, 186vh)"
+                srcSet="assets/sala-1680.webp 1680w, assets/sala-3000.webp 3000w, assets/sala-4800.webp 4800w"
               />
               <source
                 media="(prefers-reduced-motion: no-preference)"
