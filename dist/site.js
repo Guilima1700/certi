@@ -38,7 +38,7 @@ function renderizar() {
   for (const item of visiveis) {
     const card = document.createElement("article");
     card.className = "card";
-    card.innerHTML = '<span class="card-mark">'+icone(item.icone)+'</span><h3></h3><p></p><button type="button">Solicitar serviço</button>';
+    card.innerHTML = '<div class="card-art" aria-hidden="true"><span class="art-lines"></span><span class="folio"><span class="folio-lines"></span><span class="folio-seal">'+icone(item.icone)+'</span></span></div><div class="card-body"><h3></h3><p></p><button type="button">Solicitar serviço<span class="card-action" aria-hidden="true">'+icone("plus")+'</span></button></div>';
     card.querySelector("h3").textContent = item.nome;
     card.querySelector("p").textContent = item.descricao;
     const button = card.querySelector("button");

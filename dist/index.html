@@ -9,29 +9,40 @@
   <link rel="icon" href="assets/icone.png">
   <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="abertura.css">
   <script defer src="catalogo.js"></script>
   <script defer src="contato.js"></script>
   <script defer src="site.js"></script>
+  <script defer src="abertura.js"></script>
 </head>
 <body>
 <a class="skip" href="#servicos">Ir para os serviços</a>
-<div class="cover" id="inicio">
-  <picture class="hero-photo"><source media="(max-width: 700px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" alt="" fetchpriority="high"></picture>
+<div class="journey" id="inicio">
+<div class="cover">
+  <div class="scene" aria-hidden="true">
+    <picture class="hero-photo"><source media="(max-width: 700px)" srcset="assets/hero-mobile.webp"><img src="assets/hero.webp" alt=""></picture>
+    <picture class="room"><source media="(prefers-reduced-motion: no-preference) and (max-width: 700px)" srcset="assets/interior-mobile.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="assets/interior.webp"><img alt="" fetchpriority="high" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="></picture>
+  </div>
   <header class="wrap main-header">
     <a class="brand" href="#inicio" aria-label="CERTI, início"><img src="assets/marca.png" alt="" width="50" height="43"><span><b>CERTI</b><small>Certidões imobiliárias</small></span></a>
     <nav id="navigation" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
     <button class="button line-light header-cta" data-request="Orientação especializada" aria-label="Fale com a CERTI"><i data-icon="chat"></i><span class="wide-label">Fale com a CERTI</span><span class="small-label">Contato</span></button>
     <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menu"><i data-icon="menu"></i></button>
   </header>
+  <div class="intro-guide wrap" hidden>
+    <div class="scroll-guide"><span class="scroll-track" aria-hidden="true"></span><p>Role para sair <em>da casa.</em></p></div>
+    <button type="button" class="skip-intro">Pular abertura</button>
+  </div>
   <main class="wrap hero" aria-labelledby="titulo">
     <div class="hero-copy">
       <div class="eyebrow light"><span></span>Assessoria documental imobiliária</div>
-      <h1 id="titulo">Seu imóvel merece<br><em>atenção aos detalhes.</em></h1>
+      <h1 id="titulo" tabindex="-1">Seu imóvel merece<br><em>atenção aos detalhes.</em></h1>
       <p>Solicite certidões e conheça a situação do seu imóvel antes de comprar, vender ou regularizar. A CERTI orienta você em cada etapa.</p>
       <div class="actions"><button class="button gold" data-request><i data-icon="file-check"></i>Solicitar certidão</button><a class="text-link" href="#servicos">Explorar serviços</a></div>
     </div>
     <a class="deadline" href="#prazos" aria-label="Prazo de até 4 horas úteis por matrícula. Consulte as condições."><i data-icon="clock"></i><span><small>Por número de matrícula</small><strong>Até 4 horas úteis*</strong></span></a>
   </main>
+</div>
 </div>
 <section class="trust" aria-label="Atendimento da CERTI"><div class="wrap trust-inner">
   <div><i data-icon="map-pin"></i><span>Atendimento em todo o Brasil</span></div>
