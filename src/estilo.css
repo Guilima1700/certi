@@ -196,6 +196,9 @@ details[open] summary::after{transform:translateY(-50%) rotate(0)}
 .rodape-base{display:flex;align-items:flex-start;justify-content:space-between;gap:28px;padding-block:24px 30px;border-top:1px solid #ffffff1f;color:#a9b6bb;font-size:.84rem}
 .rodape-base p{max-width:62ch}
 .rodape-base>div{display:flex;align-items:center;gap:24px;flex:none}
+.rodape-creditos{display:flex;align-items:center;gap:14px}
+.rodape-creditos a{color:#e6ecee;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .18s}
+.rodape-creditos a:hover{color:var(--gold)}
 .topo{display:inline-flex;align-items:center;gap:8px;color:#e6ecee;transition:color .18s}
 .topo:hover{color:var(--gold)}
 .topo .icon{width:16px;height:16px}

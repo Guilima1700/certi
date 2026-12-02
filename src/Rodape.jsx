@@ -40,7 +40,19 @@ export default function Rodape({ pedir }) {
           contado após o pagamento e a validação dos dados.
         </p>
         <div>
-          <small>© {new Date().getFullYear()} CERTI</small>
+          <div className="rodape-creditos">
+            <small>© {new Date().getFullYear()} CERTI</small>
+            <small>
+              Site desenvolvido pela{" "}
+              <a
+                href="https://www.instagram.com/crystallcode/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Crystal Code
+              </a>
+            </small>
+          </div>
           <a className="topo" href="#inicio">
             <Icon name="arrow-up" />
             Voltar ao início
